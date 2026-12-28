@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Statement Verification</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f9;
+      color: #1f2937;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 560px;
+      border-radius: 10px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+      padding: 28px 32px;
+      border-top: 5px solid #0b5ed7;
+    }
+    .header-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0b5ed7;
+      margin-bottom: 10px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #0f5132;
+      background-color: #d1e7dd;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+      letter-spacing: 0.4px;
+    }
+    .subtitle {
+      font-size: 13.5px;
+      color: #4b5563;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+    .details-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .details-table tr {
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .details-table tr:last-child {
+      border-bottom: none;
+    }
+    .details-table td {
+      padding: 12px 6px;
+      font-size: 14px;
+    }
+    .label {
+      color: #6b7280;
+      font-weight: 600;
+      width: 48%;
+    }
+    .value {
+      color: #111827;
+      font-weight: 700;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="header-title">Account Statement Verification</div>
+    <div class="badge">&#8226; VERIFICATION DETAILS</div>
+    <p class="subtitle">
+      The following information was retrieved from the scanned QR Code and verified.
+    </p>
+    <table class="details-table">
+      <tr>
+        <td class="label">Account No</td>
+        <td class="value">2021570018878</td>
+      </tr>
+      <tr>
+        <td class="label">Account Name</td>
+        <td class="value">GANI MIAH</td>
+      </tr>
+      <tr>
+        <td class="label">Opening Balance</td>
+        <td class="value">685,420.00</td>
+      </tr>
+      <tr>
+        <td class="label">Closing Balance</td>
+        <td class="value">1,248,500.00</td>
+      </tr>
+      <tr>
+        <td class="label">Report Generation Date</td>
+        <td class="value">28-Dec-2026</td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>
